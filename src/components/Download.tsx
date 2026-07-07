@@ -22,7 +22,7 @@ export default function Download() {
             <p className="dl-card-desc">Pay rent, view your roommate profile, report maintenance items, sign digital lease contracts, and generate digital gate passes.</p>
           </div>
           <div className="dl-action-row">
-            <a href="https://expo.dev/accounts/ahirraoyash20/projects/myPgHub-tenant-Application/builds/b6daed55-16e6-4199-9393-d881ed32ea01" className="dl-button tenant-dl-btn" id="btn-dl-tenant" download>
+            <a href="/tenant-app.apk" className="dl-button tenant-dl-btn" id="btn-dl-tenant" download="tenant-app.apk">
               <DownloadIcon size={18} /> Download APK
             </a>
             <div className="qr-code-box">
@@ -54,7 +54,7 @@ export default function Download() {
             <p className="dl-card-desc">Complete admin access. Monitor collections, map hostel layout capacity, manage onboarding, assign tasks to managers, and run KYC reports.</p>
           </div>
           <div className="dl-action-row">
-            <a href="../myPgHub-Owner-Application/build-preview.apk" className="dl-button owner-dl-btn" id="btn-dl-owner" download>
+            <a href="/owner-app.apk" className="dl-button owner-dl-btn" id="btn-dl-owner" download="owner-app.apk">
               <DownloadIcon size={18} /> Download APK
             </a>
             <div className="qr-code-box">
