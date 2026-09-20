@@ -1,0 +1,26 @@
+{
+  "owner": {
+    "latestVersion": "1.0.0",
+    "latestVersionCode": 1,
+    "minSupportedVersionCode": 1,
+    "forceUpdate": false,
+    "downloadUrl": "/owner-app.apk",
+    "releaseNotes": [
+      "Property & tenant management",
+      "Cash & offline payment verification",
+      "Real-time expense and complaint tracking"
+    ]
+  },
+  "tenant": {
+    "latestVersion": "1.0.0",
+    "latestVersionCode": 1,
+    "minSupportedVersionCode": 1,
+    "forceUpdate": false,
+    "downloadUrl": "/tenant-app.apk",
+    "releaseNotes": [
+      "Rent payment with offline UTR/screenshot upload",
+      "Instant rent receipt generation",
+      "Complaint and gatepass tracking"
+    ]
+  }
+}
